@@ -1,3 +1,5 @@
+Este recurso é o indicado para manipulação (leitura, deleção ou criação) de invoices quando não se sabe o id da invoice ou deseja-se efetuar uma leitura ou deleção de múltiplas invoices de uma só vez.
+
 ## URL
 `http://<host>/invoices`
 
