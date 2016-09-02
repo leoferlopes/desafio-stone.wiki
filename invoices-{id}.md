@@ -1,3 +1,5 @@
+Este recurso fornece meios para a manipulação (leitura e deleção) de uma invoice através de sua id.
+
 ## URL
 `http://<host>/invoices/{id}`
 
