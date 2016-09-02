@@ -34,3 +34,26 @@ A resposta será um JSON Array com os resultados da consulta, por exemplo:
   ...
 ]
 ```
+
+
+## Método DELETE
+Efetua uma deleção lógica das Invoices de acordo com os filtros informados nos parâmetros.
+
+### Parâmetros
+|Parâmetro|Descrição|
+|---------|---------|
+|token|**Necessário**<br />Token de aplicação. Deve ser igual ao token armazenado no arquivo de configuração.|
+|month|**Opcional**<br />Mês de referência das notas fiscais. Caso este campo seja informado só serão deletadas as notas fiscais cujo mês de referência corresponda ao valor informado.|
+|year|**Opcional**<br />Ano de referência das notas fiscais. Caso este campo seja informado só serão deletadas as notas fiscais cujo ano de referência corresponda ao valor informado.|
+|document|**Opcional**<br />Documento das notas fiscais. Caso este campo seja informado só serão deletadas as notas fiscais cujo documento corresponda ao valor informado.|
+
+Caso nenhum filtro seja informado, serão deletadas todas as notas fiscais.
+
+### Resposta
+
+A resposta será um objeto JSON com o número de invoices deletadas, por exemplo:
+```json
+{
+  "deleted": 4
+}
+```
