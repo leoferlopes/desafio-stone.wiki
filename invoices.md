@@ -15,7 +15,7 @@ Lista as Invoices de acordo com os filtros informados nos parâmetros. O resulta
 |page|**Opcional**<br />Página do resultado (a primeira página é a página 0).<br />**Valor padrão: 0**|
 |pageSize|**Opcional**<br />Número de invoices listadas em cada página.<br />**Valor padrão: 10**|
 
-Caso nenhum filtro seja informado, serão listados todas as notas fiscais.
+Caso nenhum filtro seja informado, serão listadas todas as notas fiscais.
 
 ### Resposta
 
