@@ -53,7 +53,7 @@ A hora de criação e a id da nota fiscal serão automaticamente geradas.
 
 ### Resposta
 
-A resposta será um JSON Array com os resultados da consulta, por exemplo:
+A resposta será um objeto JSON com o novo recurso criado, por exemplo, a resposta da requisição com os parâmetros `token=abcd1234&month=9&year=2016&document=documento1&description=exemplo%20de%20descrição&amount=19.95` foi:
 ```json
 {
   "id": 10,
