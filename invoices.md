@@ -19,7 +19,7 @@ Caso nenhum filtro seja informado, serão listados todas as notas fiscais.
 
 ### Resposta
 
-A resposta será um JSON Array com os resultados:
+A resposta será um JSON Array com os resultados da consulta, por exemplo:
 ```json
 [
   ...,
