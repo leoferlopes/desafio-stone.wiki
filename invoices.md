@@ -35,7 +35,6 @@ A resposta será um JSON Array com os resultados da consulta, por exemplo:
 ]
 ```
 
-
 ## Método DELETE
 Efetua uma deleção lógica das Invoices de acordo com os filtros informados nos parâmetros.
 
