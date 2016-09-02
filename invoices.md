@@ -35,6 +35,37 @@ A resposta será um JSON Array com os resultados da consulta, por exemplo:
 ]
 ```
 
+
+## Método POST
+Cria uma nova Invoice de acordo com os atributos informados nos parâmetros.
+
+### Parâmetros
+|Parâmetro|Descrição|
+|---------|---------|
+|token|**Necessário**<br />Token de aplicação. Deve ser igual ao token armazenado no arquivo de configuração.|
+|month|**Necessário**<br />Tipo: `int`<br />Mês de referência da nota fiscal.|
+|year|**Necessário**<br />Tipo: `int`<br />Ano de referência da nota fiscal.|
+|document|**Necessário**<br />Tipo: `string`<br />Documento da nota fiscal.|
+|description|**Opcional**<br />Tipo: `string`<br />Descrição da nota fiscal.|
+|amount|**Opcional**<br />Tipo: `float`<br />Valor da nota fiscal.|
+
+A hora de criação e a id da nota fiscal serão automaticamente geradas.
+
+### Resposta
+
+A resposta será um JSON Array com os resultados da consulta, por exemplo:
+```json
+{
+  "id": 10,
+  "createdAt": "2016-09-02T03:26:52Z",
+  "referenceMonth": 9,
+  "referenceYear": 2016,
+  "document": "documento1",
+  "description": "exemplo de descrição",
+  "amount": 19.95
+}
+```
+
 ## Método DELETE
 Efetua uma deleção lógica das Invoices de acordo com os filtros informados nos parâmetros.
 
